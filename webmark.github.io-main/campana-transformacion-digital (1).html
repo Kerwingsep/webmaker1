@@ -1,0 +1,967 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campaña de Lanzamiento - Transformación Digital Total</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;900&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            line-height: 1.6;
+            color: #000000;
+            background: #FFFFFF;
+        }
+
+        .page {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 60px 40px;
+            background: white;
+        }
+
+        .cover {
+            text-align: center;
+            padding: 120px 40px;
+            background: linear-gradient(135deg, #0066FF 0%, #003D99 100%);
+            color: white;
+            margin: -60px -40px 60px -40px;
+        }
+
+        .cover-badge {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+            padding: 12px 30px;
+            border-radius: 30px;
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 30px;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 64px;
+            font-weight: 900;
+            line-height: 1.1;
+            margin-bottom: 20px;
+            letter-spacing: -2px;
+        }
+
+        .subtitle {
+            font-size: 22px;
+            font-weight: 300;
+            margin-bottom: 40px;
+            opacity: 0.95;
+        }
+
+        .campaign-meta {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 40px;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .meta-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .meta-label {
+            opacity: 0.8;
+            font-weight: 400;
+            text-transform: uppercase;
+            font-size: 11px;
+            letter-spacing: 1px;
+        }
+
+        h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 42px;
+            font-weight: 900;
+            color: #0066FF;
+            margin: 60px 0 30px 0;
+            line-height: 1.2;
+        }
+
+        h3 {
+            font-size: 28px;
+            font-weight: 700;
+            color: #000000;
+            margin: 40px 0 20px 0;
+            position: relative;
+            padding-left: 20px;
+        }
+
+        h3::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 5px;
+            height: 30px;
+            background: linear-gradient(180deg, #0066FF, #003D99);
+            border-radius: 3px;
+        }
+
+        h4 {
+            font-size: 20px;
+            font-weight: 700;
+            color: #000000;
+            margin: 30px 0 15px 0;
+        }
+
+        p {
+            margin-bottom: 15px;
+            font-size: 16px;
+            color: #000000;
+        }
+
+        .intro {
+            font-size: 18px;
+            font-weight: 400;
+            color: #000000;
+            line-height: 1.8;
+            margin-bottom: 40px;
+            padding: 30px;
+            background: linear-gradient(135deg, rgba(0, 102, 255, 0.05), rgba(255, 255, 255, 0.1));
+            border-left: 5px solid #0066FF;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .highlight-box {
+            background: linear-gradient(135deg, #0066FF, #3399FF);
+            color: white;
+            padding: 40px;
+            border-radius: 12px;
+            margin: 40px 0;
+        }
+
+        .highlight-box h3 {
+            color: white;
+            margin-top: 0;
+            padding-left: 0;
+        }
+
+        .highlight-box h3::before {
+            display: none;
+        }
+
+        .highlight-box p {
+            color: rgba(255, 255, 255, 0.95);
+        }
+
+        .strategy-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin: 40px 0;
+        }
+
+        .strategy-card {
+            background: #FFFFFF;
+            padding: 30px;
+            border-radius: 12px;
+            border: 2px solid #E0E0E0;
+            transition: all 0.3s;
+        }
+
+        .strategy-card:hover {
+            border-color: #0066FF;
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 102, 255, 0.2);
+        }
+
+        .strategy-icon {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .strategy-card h4 {
+            font-size: 22px;
+            margin-top: 0;
+        }
+
+        .strategy-card ul {
+            list-style: none;
+            padding: 0;
+            margin-top: 15px;
+        }
+
+        .strategy-card li {
+            padding: 8px 0;
+            font-size: 14px;
+            color: #000000;
+            position: relative;
+            padding-left: 20px;
+        }
+
+        .strategy-card li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #0066FF;
+            font-weight: 700;
+        }
+
+        .timeline {
+            position: relative;
+            padding: 40px 0;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 40px;
+            top: 0;
+            bottom: 0;
+            width: 3px;
+            background: linear-gradient(180deg, #0066FF, #003D99);
+        }
+
+        .timeline-item {
+            position: relative;
+            padding-left: 100px;
+            margin-bottom: 50px;
+        }
+
+        .timeline-marker {
+            position: absolute;
+            left: 20px;
+            width: 40px;
+            height: 40px;
+            background: white;
+            border: 4px solid #0066FF;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 900;
+            color: #0066FF;
+            font-size: 18px;
+        }
+
+        .timeline-content {
+            background: #FFFFFF;
+            padding: 25px;
+            border-radius: 12px;
+            border-left: 4px solid #0066FF;
+            border: 1px solid #E0E0E0;
+            border-left: 4px solid #0066FF;
+        }
+
+        .pricing-table {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin: 40px 0;
+        }
+
+        .pricing-card {
+            background: white;
+            border: 2px solid #E0E0E0;
+            border-radius: 12px;
+            padding: 40px 30px;
+            text-align: center;
+            transition: all 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .pricing-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: linear-gradient(90deg, #0066FF, #3399FF);
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+
+        .pricing-card:hover {
+            border-color: #0066FF;
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 102, 255, 0.15);
+        }
+
+        .pricing-card:hover::before {
+            opacity: 1;
+        }
+
+        .pricing-card.featured {
+            border-color: #0066FF;
+            transform: scale(1.05);
+        }
+
+        .pricing-card.featured::before {
+            opacity: 1;
+        }
+
+        .pricing-badge {
+            display: inline-block;
+            background: #0066FF;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+        }
+
+        .pricing-name {
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 15px;
+            color: #000000;
+        }
+
+        .pricing-price {
+            font-size: 48px;
+            font-weight: 900;
+            color: #0066FF;
+            margin-bottom: 10px;
+        }
+
+        .pricing-period {
+            font-size: 14px;
+            color: #666666;
+            margin-bottom: 30px;
+        }
+
+        .pricing-features {
+            list-style: none;
+            padding: 0;
+            text-align: left;
+            margin-bottom: 30px;
+        }
+
+        .pricing-features li {
+            padding: 12px 0;
+            border-bottom: 1px solid #f0f0f0;
+            font-size: 14px;
+            color: #000000;
+            position: relative;
+            padding-left: 25px;
+        }
+
+        .pricing-features li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #0066FF;
+            font-weight: 700;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(135deg, #0066FF, #3399FF);
+            color: white;
+            padding: 15px 40px;
+            border-radius: 30px;
+            font-weight: 700;
+            text-decoration: none;
+            transition: all 0.3s;
+            border: none;
+            font-size: 16px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(0, 102, 255, 0.3);
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+            margin: 40px 0;
+            text-align: center;
+        }
+
+        .stat-item {
+            padding: 30px 20px;
+            background: linear-gradient(135deg, rgba(0, 102, 255, 0.05), rgba(255, 255, 255, 0.1));
+            border-radius: 12px;
+            border: 2px solid rgba(0, 102, 255, 0.1);
+        }
+
+        .stat-number {
+            font-size: 48px;
+            font-weight: 900;
+            color: #0066FF;
+            margin-bottom: 10px;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .stat-label {
+            font-size: 14px;
+            color: #000000;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .testimonial {
+            background: #FFFFFF;
+            padding: 40px;
+            border-radius: 12px;
+            margin: 40px 0;
+            position: relative;
+            border-left: 5px solid #0066FF;
+        }
+
+        .testimonial::before {
+            content: '"';
+            position: absolute;
+            top: 20px;
+            left: 30px;
+            font-size: 80px;
+            color: rgba(0, 102, 255, 0.1);
+            font-family: 'Playfair Display', serif;
+            line-height: 1;
+        }
+
+        .testimonial-text {
+            font-size: 18px;
+            font-style: italic;
+            margin-bottom: 20px;
+            color: #000000;
+            position: relative;
+            z-index: 1;
+        }
+
+        .testimonial-author {
+            font-weight: 700;
+            color: #0066FF;
+        }
+
+        .benefits-list {
+            list-style: none;
+            padding: 0;
+            margin: 30px 0;
+        }
+
+        .benefits-list li {
+            padding: 20px 20px 20px 70px;
+            margin-bottom: 20px;
+            background: #FFFFFF;
+            border-radius: 12px;
+            position: relative;
+            font-size: 16px;
+            color: #000000;
+            border: 1px solid #E0E0E0;
+        }
+
+        .benefits-list li::before {
+            content: '✓';
+            position: absolute;
+            left: 25px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 30px;
+            height: 30px;
+            background: linear-gradient(135deg, #0066FF, #3399FF);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 900;
+            font-size: 18px;
+        }
+
+        .platform-grid {
+            display: grid;
+            grid-template-columns: repeat(6, 1fr);
+            gap: 20px;
+            margin: 40px 0;
+        }
+
+        .platform-item {
+            background: #FFFFFF;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+            transition: all 0.3s;
+            border: 1px solid #E0E0E0;
+        }
+
+        .platform-item:hover {
+            background: linear-gradient(135deg, rgba(0, 102, 255, 0.08), rgba(51, 153, 255, 0.05));
+            transform: scale(1.05);
+            border-color: #0066FF;
+        }
+
+        .platform-icon {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        .platform-name {
+            font-size: 12px;
+            font-weight: 700;
+            color: #000000;
+        }
+
+        .cta-section {
+            background: linear-gradient(135deg, #0066FF, #3399FF);
+            color: white;
+            padding: 80px 40px;
+            text-align: center;
+            border-radius: 16px;
+            margin: 60px 0;
+        }
+
+        .cta-section h2 {
+            color: white;
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .cta-section p {
+            color: rgba(255, 255, 255, 0.95);
+            font-size: 20px;
+            margin-bottom: 40px;
+        }
+
+        .cta-section .cta-button {
+            background: white;
+            color: #0066FF;
+            font-size: 18px;
+            padding: 18px 50px;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 60px 40px 40px 40px;
+            border-top: 2px solid #f0f0f0;
+            margin-top: 60px;
+        }
+
+        .footer-brand {
+            font-size: 32px;
+            font-weight: 900;
+            color: #0066FF;
+            margin-bottom: 10px;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .footer-tagline {
+            font-size: 14px;
+            color: #666666;
+            margin-bottom: 30px;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            font-size: 14px;
+            color: #000000;
+        }
+
+        @media print {
+            .page {
+                max-width: 100%;
+                padding: 40px;
+            }
+            
+            .cover {
+                page-break-after: always;
+            }
+            
+            h2 {
+                page-break-before: auto;
+                page-break-after: avoid;
+            }
+            
+            .strategy-card,
+            .timeline-item,
+            .pricing-card {
+                page-break-inside: avoid;
+            }
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 42px;
+            }
+            
+            h2 {
+                font-size: 32px;
+            }
+            
+            .strategy-grid,
+            .pricing-table,
+            .platform-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <!-- PORTADA -->
+        <div class="cover">
+            <div class="cover-badge">Campaña Exclusiva</div>
+            <h1>TRANSFORMACIÓN<br>DIGITAL TOTAL</h1>
+            <p class="subtitle">El Sistema Definitivo para Dominar tu Presencia Digital<br>y Multiplicar tus Resultados Comerciales</p>
+            <div class="campaign-meta">
+                <div class="meta-item">
+                    <div class="meta-label">Alcance</div>
+                    <div>Maximizado</div>
+                </div>
+                <div class="meta-item">
+                    <div class="meta-label">Plataformas</div>
+                    <div>Múltiples Redes</div>
+                </div>
+                <div class="meta-item">
+                    <div class="meta-label">Enfoque</div>
+                    <div>Integral</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- INTRODUCCIÓN -->
+        <div class="intro">
+            <strong>¿Estás cansado de publicar en redes sociales sin resultados tangibles?</strong> Esta campaña está diseñada para empresarios y negocios que están listos para dar el salto definitivo hacia una presencia digital profesional, consistente y altamente rentable. No más adivinanzas. No más esfuerzos dispersos. Es hora de implementar un sistema probado que trabaja 24/7 para tu negocio.
+        </div>
+
+        <!-- PROBLEMA -->
+        <h2>El Problema que Resolvemos</h2>
+        <p>La mayoría de los negocios luchan con su presencia digital porque:</p>
+        
+        <ul class="benefits-list">
+            <li><strong>No tienen un sistema estructurado</strong> - Publican cuando tienen tiempo, sin estrategia ni consistencia, perdiendo oportunidades de negocio todos los días</li>
+            <li><strong>Desconocen su embudo de ventas</strong> - No saben cómo convertir seguidores en clientes reales, desperdiciando el tráfico que generan</li>
+            <li><strong>Carecen de presencia omnicanal</strong> - Se enfocan en una sola plataforma mientras su competencia domina múltiples canales</li>
+            <li><strong>No miden sus resultados</strong> - Invierten tiempo y dinero sin saber qué funciona y qué no, navegando a ciegas</li>
+        </ul>
+
+        <!-- SOLUCIÓN -->
+        <h2>La Solución: Sistema MASIVO Integral</h2>
+        <p>Implementamos un ecosistema digital completo basado en la <strong>Estrategia MASIVO</strong> - Volumen y Presencia Digital constante que garantiza:</p>
+
+        <div class="stats-grid">
+            <div class="stat-item">
+                <div class="stat-number">∞</div>
+                <div class="stat-label">Publicaciones Consistentes</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">∞</div>
+                <div class="stat-label">Plataformas Activas</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">∞</div>
+                <div class="stat-label">Contenido Estratégico</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">∞</div>
+                <div class="stat-label">Presencia Digital</div>
+            </div>
+        </div>
+
+        <!-- ESTRATEGIAS -->
+        <h2>Tres Estrategias, Un Objetivo</h2>
+        <p>Combinamos las mejores prácticas de marketing digital para crear un sistema adaptable a tus necesidades:</p>
+
+        <div class="strategy-grid">
+            <div class="strategy-card">
+                <div class="strategy-icon">🚀</div>
+                <h4>MASIVO</h4>
+                <p style="font-size: 13px; color: #666666; margin-bottom: 15px;">Volumen & Presencia</p>
+                <ul>
+                    <li>Publicaciones frecuentes</li>
+                    <li>Múltiples plataformas</li>
+                    <li>Alcance máximo</li>
+                    <li>Testeo continuo</li>
+                    <li>Visibilidad constante</li>
+                </ul>
+            </div>
+            <div class="strategy-card">
+                <div class="strategy-icon">💎</div>
+                <h4>UP</h4>
+                <p style="font-size: 13px; color: #666666; margin-bottom: 15px;">Calidad & Exclusividad</p>
+                <ul>
+                    <li>Contenido premium</li>
+                    <li>Producción profesional</li>
+                    <li>Posicionamiento alto</li>
+                    <li>Mayor engagement</li>
+                    <li>Diferenciación clara</li>
+                </ul>
+            </div>
+            <div class="strategy-card">
+                <div class="strategy-icon">📖</div>
+                <h4>STORY</h4>
+                <p style="font-size: 13px; color: #666666; margin-bottom: 15px;">Narrativa & Conexión</p>
+                <ul>
+                    <li>Storytelling emocional</li>
+                    <li>Contenido seriado</li>
+                    <li>Conexión profunda</li>
+                    <li>Audiencia leal</li>
+                    <li>Narrativa única</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- QUÉ INCLUYE -->
+        <h2>¿Qué Incluye Esta Campaña?</h2>
+
+        <h3>1. Estructuración y Embudo de Ventas</h3>
+        <ul class="benefits-list">
+            <li><strong>Análisis Profundo:</strong> Estudiamos tu mercado, competencia y audiencia objetivo para crear una estrategia personalizada</li>
+            <li><strong>Embudo Personalizado:</strong> Diseñamos el camino completo desde el descubrimiento hasta la conversión y fidelización</li>
+            <li><strong>Definición de KPIs:</strong> Establecemos métricas claras y alcanzables para medir el éxito real</li>
+            <li><strong>Customer Journey Mapping:</strong> Documentamos cada punto de contacto con tu cliente ideal</li>
+        </ul>
+
+        <h3>2. Presencia Digital Completa</h3>
+        <ul class="benefits-list">
+            <li><strong>Diseño Web Profesional:</strong> Página web responsive optimizada para conversión</li>
+            <li><strong>Tienda Online:</strong> E-commerce completo con pasarela de pagos integrada</li>
+            <li><strong>Gestión de Inventario:</strong> Sistema automatizado para control de productos y stock</li>
+            <li><strong>Optimización SEO:</strong> Tu sitio web posicionado para aparecer en búsquedas relevantes</li>
+        </ul>
+
+        <h3>3. Dominio de 6 Plataformas Clave</h3>
+        <div class="platform-grid">
+            <div class="platform-item">
+                <div class="platform-icon">📱</div>
+                <div class="platform-name">Instagram</div>
+            </div>
+            <div class="platform-item">
+                <div class="platform-icon">🐦</div>
+                <div class="platform-name">Twitter/X</div>
+            </div>
+            <div class="platform-item">
+                <div class="platform-icon">▶️</div>
+                <div class="platform-name">YouTube</div>
+            </div>
+            <div class="platform-item">
+                <div class="platform-icon">💬</div>
+                <div class="platform-name">WhatsApp</div>
+            </div>
+            <div class="platform-item">
+                <div class="platform-icon">🎵</div>
+                <div class="platform-name">TikTok</div>
+            </div>
+            <div class="platform-item">
+                <div class="platform-icon">💼</div>
+                <div class="platform-name">LinkedIn</div>
+            </div>
+        </div>
+
+        <h3>4. Producción de Contenido Profesional</h3>
+        <ul class="benefits-list">
+            <li><strong>Edición de Video Profesional:</strong> Videos cortos, reels, stories y contenido long-form de alta calidad</li>
+            <li><strong>Diseño Gráfico Estratégico:</strong> Plantillas personalizadas y contenido visual que convierte</li>
+            <li><strong>Copywriting Persuasivo:</strong> Textos optimizados para engagement y ventas</li>
+            <li><strong>Calendario de Contenido:</strong> Planificación estratégica de 90 días con publicaciones programadas</li>
+        </ul>
+
+        <h3>5. Capacitación y Empoderamiento</h3>
+        <ul class="benefits-list">
+            <li><strong>Sesiones de Formación:</strong> Aprende a dominar cada herramienta y plataforma</li>
+            <li><strong>Consultoría Estratégica:</strong> Reuniones mensuales para optimizar resultados</li>
+            <li><strong>Reportes Detallados:</strong> Análisis completos con insights accionables</li>
+            <li><strong>Soporte Continuo:</strong> Acompañamiento durante toda la campaña</li>
+        </ul>
+
+        <!-- TIMELINE -->
+        <h2>Plan de Implementación Estratégica</h2>
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-marker">1</div>
+                <div class="timeline-content">
+                    <h4>Fase 1: Análisis y Estructuración</h4>
+                    <p><strong>Etapa Inicial:</strong> Análisis profundo de mercado, competencia y audiencia. Definición de objetivos y estrategia personalizada.</p>
+                    <p><strong>Etapa de Diseño:</strong> Creación del embudo de ventas, estrategia de contenido y estructura de marca. Inicio de producción de contenido base.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-marker">2</div>
+                <div class="timeline-content">
+                    <h4>Fase 2: Creación y Lanzamiento</h4>
+                    <p><strong>Desarrollo Digital:</strong> Creación de página web, tienda online y configuración de todas las plataformas sociales.</p>
+                    <p><strong>Activación:</strong> Producción de contenido, lanzamiento oficial en todas las plataformas y activación de campañas estratégicas.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-marker">3</div>
+                <div class="timeline-content">
+                    <h4>Fase 3: Optimización y Escalamiento</h4>
+                    <p><strong>Análisis y Mejora:</strong> Evaluación de resultados, optimización de campañas y ajuste de estrategias según datos reales.</p>
+                    <p><strong>Consolidación:</strong> Escalamiento de contenido exitoso, capacitación completa y entrega de sistema funcionando continuamente.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- RESULTADOS ESPERADOS -->
+        <div class="highlight-box">
+            <h3>Nuestro Alcance Maximiza Tu Potencial</h3>
+            <p>✓ <strong>Tráfico Web:</strong> Incremento significativo en visitas a tu sitio web</p>
+            <p>✓ <strong>Leads Calificados:</strong> Generación constante de prospectos de calidad</p>
+            <p>✓ <strong>Engagement:</strong> Tasa de interacción superior al promedio de tu industria</p>
+            <p>✓ <strong>Ventas Online:</strong> Sistema de e-commerce generando ventas automáticas continuamente</p>
+            <p>✓ <strong>Autoridad de Marca:</strong> Posicionamiento como líder en tu nicho</p>
+            <p>✓ <strong>ROI Positivo:</strong> Retorno de inversión medible y escalable</p>
+        </div>
+
+        <!-- PAQUETES -->
+        <h2>Soluciones Personalizadas</h2>
+        <p style="text-align: center; font-size: 18px; margin-bottom: 40px;">Cada negocio es único. Diseñamos paquetes adaptados a tus necesidades específicas:</p>
+
+        <div class="pricing-table">
+            <div class="pricing-card">
+                <div class="pricing-name">STARTER</div>
+                <div class="pricing-price">Personalizado</div>
+                <div class="pricing-period">Según tus necesidades</div>
+                <ul class="pricing-features">
+                    <li>Estrategia MASIVO Básica</li>
+                    <li>Múltiples Plataformas</li>
+                    <li>Página Web Profesional</li>
+                    <li>Publicaciones Consistentes</li>
+                    <li>Calendario de Contenido</li>
+                    <li>Branding Visual</li>
+                    <li>Reportes Periódicos</li>
+                    <li>Soporte Continuo</li>
+                </ul>
+                <button class="cta-button">Consultar</button>
+            </div>
+
+            <div class="pricing-card featured">
+                <div class="pricing-badge">Más Completo</div>
+                <div class="pricing-name">PROFESSIONAL</div>
+                <div class="pricing-price">Personalizado</div>
+                <div class="pricing-period">Según tus necesidades</div>
+                <ul class="pricing-features">
+                    <li>Estrategia MASIVO + UP</li>
+                    <li>Todas las Plataformas</li>
+                    <li>Web + Tienda Online</li>
+                    <li>Publicaciones Diarias</li>
+                    <li>Video Profesional</li>
+                    <li>Gestión de Inventario</li>
+                    <li>Campañas Publicitarias</li>
+                    <li>Consultoría Estratégica</li>
+                    <li>Soporte Prioritario</li>
+                </ul>
+                <button class="cta-button">Consultar</button>
+            </div>
+
+            <div class="pricing-card">
+                <div class="pricing-name">ENTERPRISE</div>
+                <div class="pricing-price">Personalizado</div>
+                <div class="pricing-period">Según tus necesidades</div>
+                <ul class="pricing-features">
+                    <li>Las Tres Estrategias Integradas</li>
+                    <li>Omnipresencia Total</li>
+                    <li>E-commerce Avanzado</li>
+                    <li>Producción Ilimitada</li>
+                    <li>Contenido Cinematográfico</li>
+                    <li>Automatizaciones Premium</li>
+                    <li>Equipo Dedicado</li>
+                    <li>Consultoría Continua</li>
+                    <li>Soporte Premium</li>
+                </ul>
+                <button class="cta-button">Consultar</button>
+            </div>
+        </div>
+
+        <!-- GARANTÍA -->
+        <div class="highlight-box">
+            <h3>Garantía de Resultados</h3>
+            <p>Estamos tan seguros de nuestro sistema que ofrecemos una <strong>Garantía de Satisfacción</strong>. Si después de implementar la estrategia no ves resultados tangibles en tu presencia digital, trabajaremos contigo hasta alcanzar los objetivos establecidos. Nuestro compromiso es tu éxito.</p>
+        </div>
+
+        <!-- FAQ -->
+        <h2>Preguntas Frecuentes</h2>
+
+        <h4>¿Qué sucede si no tengo presencia en redes sociales actualmente?</h4>
+        <p>¡Perfecto! Comenzaremos desde cero con una estrategia sólida. De hecho, es más fácil construir correctamente desde el inicio que corregir malas prácticas existentes.</p>
+
+        <h4>¿Cuánto tiempo debo dedicar yo personalmente?</h4>
+        <p>Nos encargamos de todo el trabajo pesado. Solo necesitarás dedicar tiempo limitado para reuniones de seguimiento y aprobación de contenido.</p>
+
+        <h4>¿Funciona para cualquier tipo de negocio?</h4>
+        <p>Hemos trabajado exitosamente con restaurantes, consultorías, e-commerce, servicios profesionales, academias y más. La estrategia se adapta a tu industria específica.</p>
+
+        <h4>¿Qué pasa después de completar el programa?</h4>
+        <p>Tendrás un sistema completamente funcional y podrás continuar gestionándolo tú mismo con lo aprendido, o contratar nuestros servicios de mantenimiento.</p>
+
+        <h4>¿Incluye la publicidad pagada en redes sociales?</h4>
+        <p>El presupuesto publicitario se define según tus necesidades. Nosotros diseñamos y gestionamos las campañas para maximizar tu inversión.</p>
+
+        <!-- CTA FINAL -->
+        <div class="cta-section">
+            <h2>Tu Transformación Digital<br>Comienza Hoy</h2>
+            <p>No esperes más para dominar tu presencia digital.<br>Descubre cómo maximizar tu alcance.</p>
+            <button class="cta-button">Agendar Consultoría Gratuita</button>
+            <p style="margin-top: 30px; font-size: 16px;">📞 Sin compromiso • Análisis personalizado • Estrategia adaptada</p>
+        </div>
+
+        <!-- FOOTER -->
+        <div class="footer">
+            <div class="footer-brand">JORGE VILLAMIZAR</div>
+            <div class="footer-tagline">Estratega de Marketing Digital</div>
+            <div class="contact-info">
+                <div>📧 <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="e1828e8f958082958ea18b8e93868497888d8d808c889b8093cf828e8c">[email&#160;protected]</a></div>
+                <div>📱 +1 (555) 123-4567</div>
+                <div>🌐 www.jorgevillamizar.com</div>
+            </div>
+            <p style="margin-top: 40px; color: #666666; font-size: 12px;">
+                "La excelencia en marketing no es un destino, es un viaje continuo de innovación y resultados"
+            </p>
+        </div>
+    </div>
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+        // Add smooth scroll behavior
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Add animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.strategy-card, .timeline-item, .pricing-card, .testimonia

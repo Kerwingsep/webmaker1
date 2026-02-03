@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="es" class="no-js" >
+<head>
+
+    <!--- basic page needs
+    ================================================== -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title data-i18n="title">Dev Jose Sanchez</title>
+
+    <script src="js/init.js"></script>
+
+    <!-- CSS
+    ================================================== -->
+    <link rel="stylesheet" href="css/vendor.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- Font Awesome (free) for social icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- favicons
+    ================================================== -->
+   
+    <link rel="icon" type="image/png" sizes="32x32" href="images/perfil.jpg">
+    
+    
+
+</head>
+
+
+<body id="top">
+
+    
+    <!-- preloader
+    ================================================== -->
+    <div id="preloader">
+        <div id="loader" class="dots-fade">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+    </div>
+
+
+    <!-- page wrap
+    ================================================== -->
+    <div id="page" class="s-pagewrap">
+
+
+        <!-- # site header 
+        ================================================== -->
+        <header class="s-header">
+            <div class="row s-header__inner">
+
+                <div class="s-header__block">
+                    <div class="s-header__logo">
+                        <a class="logo" href="index.html">
+                            <img src="images/logo.jpg" alt="Homepage">
+                        </a>
+                    </div>
+
+                    <a class="s-header__menu-toggle" href="#0"><span data-i18n="menu">Menu</span></a>
+                </div> <!-- end s-header__block -->
+
+                <nav class="s-header__nav">    
+                    <ul class="s-header__menu-links">
+                        <li class="current"><a class="smoothscroll" href="#intro" data-i18n="nav_intro">Intro</a></li>
+                        <li><a class="smoothscroll" href="#about" data-i18n="nav_about">About</a></li>
+                        <li><a class="smoothscroll" href="#works" data-i18n="nav_works">Works</a></li>
+                        <li><a class="smoothscroll" href="#footer" data-i18n="nav_contact">Contact</a></li>
+                        <div class="lang-toggle" aria-hidden="false">
+                        <button id="btn-es" class="btn-lang" type="button" title="Español" aria-label="Cambiar a español">ES</button>
+                        <button id="btn-en" class="btn-lang" type="button" title="English" aria-label="Switch to English">EN</button>
+                    </div>
+                    </ul> <!-- s-header__menu-links -->    
+
+                    <!-- Language toggle (moved into nav for proper placement) -->
+                    
+                </nav> <!-- end s-header__nav -->
+
+            </div> <!-- end s-header__inner -->
+        </header> <!-- end s-header -->
+
+
+        <!-- # intro
+        ================================================== -->
+        <section id="intro" class="s-intro target-section">
+
+            <div class="row s-intro__content width-sixteen-col">
+                <div class="column lg-12 s-intro__content-inner grid-block grid-16">
+                    
+                    <div class="s-intro__content-text">
+
+                        <div id="intro-pretitle" class="s-intro__content-pretitle text-pretitle" data-i18n="pretitle"><!--Rellena JSON--></div>
+                        <h1 id="intro-title" class="s-intro__content-title" data-i18n="intro_title">
+                        <!--Rellena JSON-->
+                        </h1>                            
+
+                        
+
+                        <div class="s-intro__content-btns">
+                            <a id="btn-more-about" class="smoothscroll btn" href="#about" data-i18n="btn_more_about"><!--Rellena JSON--></a>
+                            <a  class="btn btn--stroke" href="https://wa.link/3eucnb" target="_blank" rel="noopener noreferrer" data-i18n="btn_get_in_touch"><!--Rellena JSON--></a>
+                        </div> <!-- s-intro__content-btns -->   
+
+                    </div> <!-- s-intro__content-text -->                     
+                    
+                </div> <!-- s-intro__content-inner -->  
+            </div> <!-- s-intro__content -->
+
+            <ul class="s-intro__social social-list">
+                
+
+                <li>
+                    <a href="https://wa.link/3eucnb" target="_blank" aria-label="WhatsApp">
+                        <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                        <span class="u-screen-reader-text" data-i18n="social_whatsapp">WhatsApp</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://www.instagram.com/web__mark?igsh=MWtuNXN3eDdjbnR3bg==" target="_blank" aria-label="Instagram">
+                        <i class="fab fa-instagram" aria-hidden="true"></i>
+                        <span class="u-screen-reader-text" data-i18n="social_instagram">Instagram</span>
+                    </a>
+                </li>
+                 
+            </ul> <!-- end s-intro__social -->
+
+            <div class="s-intro__content-media">                               
+                <img src="images/perfil.jpg" alt="Imagen Perfil">
+            </div> <!-- s-intro__content-media -->                
+
+                <div class="s-intro__btn-download">
+                <a class="btn btn--stroke" href="images/cvjosea.pdf" target="_blank" data-i18n="get_my_cv"><!--Rellena JSON--></a>
+            </div> <!-- end s-intro__btn-download -->
+            
+            <div class="s-intro__scroll-down">
+                <a href="#about" class="smoothscroll">
+                    <div class="scroll-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M11.178 19.569a.998.998 0 0 0 1.644 0l9-13A.999.999 0 0 0 21 5H3a1.002 1.002 0 0 0-.822 1.569l9 13z"></path></svg>
+                    </div>
+                    <span class="scroll-text u-screen-reader-text" data-i18n="scroll_down">Scroll Down</span>
+                </a>
+            </div> <!-- s-intro__scroll-down -->
+
+        </section> <!-- end s-intro -->
+
+
+        <!-- # about
+        ================================================== -->
+        <section id="about" class="s-about target-section">
+
+            <div class="row s-about__content">
+                <div class="column xl-12">    
+                    
+                    <div class="section-header" data-num="01">
+                        <h2 id="about-title" class="text-display-title" data-i18n="about_title">About Me.</h2>
+                    </div> <!-- end section-header -->
+
+                    <p id="about-p1" data-i18n="about_p1" class="attention-getter">
+                    </p>
+
+                    <p id="about-p2" class="attention-getter" data-i18n="about_p2">
+                    </p>
+
+                
+                        <div class="grid-list-items__item s-about__block s-about__skills">
+                            <h4 class="s-about__block-title" data-i18n="skills_title">Skills</h4>
+                                                       <p data-i18n="text-solution">Implementamos un ecosistema digital completo basado en la <strong>Estrategia MASIVO</strong> - Volumen y Presencia Digital constante que garantiza:</p>
+                        </div> <!--end s-about__block -->
+                        
+                                <div class="stats-grid">
+            <div class="stat-item">
+                <div class="stat-number">∞</div>
+                <div class="stat-label" id="stat-label" data-i18n="stat-label">Publicaciones Consistentes</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">∞</div>
+                <div class="stat-label2" id="stat-label2" data-i18n="stat-label2" >Plataformas Activas</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">∞</div>
+                <div class="stat-label3" id="stat-label3" data-i18n="stat-label3">Contenido Estratégico</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">∞</div>
+                <div class="stat-label4" data-i18n="stat-label4" id="stat-label4" >Presencia Digital</div>
+            </div>
+        </div>
+
+                    </div> <!-- grid-list-items -->
+
+
+
+                </div> <!--end column -->
+            </div> <!--end s-about__content -->
+             <!-- ESTRATEGIAS -->
+              <div class="row">
+              <div class="column xl-12">
+        <h2>Tres Estrategias, Un Objetivo</h2>
+        <p>Combinamos las mejores prácticas de marketing digital para crear un sistema adaptable a tus necesidades:</p>
+
+        <div class="strategy-grid">
+            <div class="strategy-card">
+                <div class="strategy-icon">
+                <h4>MASIVO</h4>
+                <p style="font-size: 13px; color: #666666; margin-bottom: 15px;">Volumen & Presencia</p>
+                </div>
+                <ul>
+                    <li>Publicaciones frecuentes</li>
+                    <li>Múltiples plataformas</li>
+                    <li>Alcance máximo</li>
+                    <li>Testeo continuo</li>
+                    <li>Visibilidad constante</li>
+                </ul>
+            </div>
+            <div class="strategy-card">
+                <div class="strategy-icon">
+                <h4>UP</h4>
+                <p style="font-size: 13px; color: #666666; margin-bottom: 15px;">Calidad & Exclusividad</p>
+                </div>
+                <ul>
+                    <li>Contenido premium</li>
+                    <li>Producción profesional</li>
+                    <li>Posicionamiento alto</li>
+                    <li>Mayor engagement</li>
+                    <li>Diferenciación clara</li>
+                </ul>
+            </div>
+            <div class="strategy-card">
+                <div class="strategy-icon">
+                <h4>STORY</h4>
+                <p style="font-size: 13px; color: #666666; margin-bottom: 15px;">Narrativa & Conexión</p>
+                </div>
+                <ul>
+                    <li>Storytelling emocional</li>
+                    <li>Contenido seriado</li>
+                    <li>Conexión profunda</li>
+                    <li>Audiencia leal</li>
+                    <li>Narrativa única</li>
+                </ul>
+            </div>
+        </div>
+        </div>
+        </div>
+        <!-- QUÉ INCLUYE -->
+         <div class="row">
+         <div class="column xl-12">
+        <h2 >¿Qué Incluye Esta Campaña?</h2>
+
+        <h3 >1. Estructuración y Embudo de Ventas</h3>
+        <ul class="benefits-list">
+            <li><strong>Análisis Profundo:</strong> Estudiamos tu mercado, competencia y audiencia objetivo para crear una estrategia personalizada</li>
+            <li><strong>Embudo Personalizado:</strong> Diseñamos el camino completo desde el descubrimiento hasta la conversión y fidelización</li>
+            <li><strong>Definición de KPIs:</strong> Establecemos métricas claras y alcanzables para medir el éxito real</li>
+            <li><strong>Customer Journey Mapping:</strong> Documentamos cada punto de contacto con tu cliente ideal</li>
+        </ul>
+
+        <h3 >2. Presencia Digital Completa</h3>
+        <ul class="benefits-list">
+            <li><strong>Diseño Web Profesional:</strong> Página web responsive optimizada para conversión</li>
+            <li><strong>Tienda Online:</strong> E-commerce completo con pasarela de pagos integrada</li>
+            <li><strong>Gestión de Inventario:</strong> Sistema automatizado para control de productos y stock</li>
+            <li><strong>Optimización SEO:</strong> Tu sitio web posicionado para aparecer en búsquedas relevantes</li>
+        </ul>
+
+        <h3 >3. Dominio de 6 Plataformas Clave</h3>
+        <div class="platform-grid">
+            <div class="platform-item">
+                <div class="platform-icon">📱</div>
+                <div class="platform-name">Instagram</div>
+            </div>
+            <div class="platform-item">
+                <div class="platform-icon">🐦</div>
+                <div class="platform-name">Twitter/X</div>
+            </div>
+            <div class="platform-item">
+                <div class="platform-icon">▶️</div>
+                <div class="platform-name">YouTube</div>
+            </div>
+            <div class="platform-item">
+                <div class="platform-icon">💬</div>
+                <div class="platform-name">WhatsApp</div>
+            </div>
+            <div class="platform-item">
+                <div class="platform-icon">🎵</div>
+                <div class="platform-name">TikTok</div>
+            </div>
+            <div class="platform-item">
+                <div class="platform-icon">💼</div>
+                <div class="platform-name">LinkedIn</div>
+            </div>
+        </div>
+
+        <h3 >4. Producción de Contenido Profesional</h3>
+        <ul class="benefits-list">
+            <li><strong>Edición de Video Profesional:</strong> Videos cortos, reels, stories y contenido long-form de alta calidad</li>
+            <li><strong>Diseño Gráfico Estratégico:</strong> Plantillas personalizadas y contenido visual que convierte</li>
+            <li><strong>Copywriting Persuasivo:</strong> Textos optimizados para engagement y ventas</li>
+            <li><strong>Calendario de Contenido:</strong> Planificación estratégica de 90 días con publicaciones programadas</li>
+        </ul>
+
+        <h3 >5. Capacitación y Empoderamiento</h3>
+        <ul class="benefits-list">
+            <li><strong>Sesiones de Formación:</strong> Aprende a dominar cada herramienta y plataforma</li>
+            <li><strong>Consultoría Estratégica:</strong> Reuniones mensuales para optimizar resultados</li>
+            <li><strong>Reportes Detallados:</strong> Análisis completos con insights accionables</li>
+            <li><strong>Soporte Continuo:</strong> Acompañamiento durante toda la campaña</li>
+        </ul>
+
+        <!-- TIMELINE -->
+        <h2 >Plan de Implementación Estratégica</h2>
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-marker">1</div>
+                <div class="timeline-content">
+                    <h4 >Fase 1: Análisis y Estructuración</h4>
+                    <p><strong>Etapa Inicial:</strong> Análisis profundo de mercado, competencia y audiencia. Definición de objetivos y estrategia personalizada.</p>
+                    <p><strong>Etapa de Diseño:</strong> Creación del embudo de ventas, estrategia de contenido y estructura de marca. Inicio de producción de contenido base.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-marker">2</div>
+                <div class="timeline-content">
+                    <h4 >Fase 2: Creación y Lanzamiento</h4>
+                    <p><strong>Desarrollo Digital:</strong> Creación de página web, tienda online y configuración de todas las plataformas sociales.</p>
+                    <p><strong>Activación:</strong> Producción de contenido, lanzamiento oficial en todas las plataformas y activación de campañas estratégicas.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-marker">3</div>
+                <div class="timeline-content">
+                    <h4 >Fase 3: Optimización y Escalamiento</h4>
+                    <p><strong>Análisis y Mejora:</strong> Evaluación de resultados, optimización de campañas y ajuste de estrategias según datos reales.</p>
+                    <p><strong>Consolidación:</strong> Escalamiento de contenido exitoso, capacitación completa y entrega de sistema funcionando continuamente.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- RESULTADOS ESPERADOS -->
+        <div class="highlight-box">
+            <h3 class="text-display-title">Nuestro Alcance Maximiza Tu Potencial</h3>
+            <p>✓ <strong>Tráfico Web:</strong> Incremento significativo en visitas a tu sitio web</p>
+            <p>✓ <strong>Leads Calificados:</strong> Generación constante de prospectos de calidad</p>
+            <p>✓ <strong>Engagement:</strong> Tasa de interacción superior al promedio de tu industria</p>
+            <p>✓ <strong>Ventas Online:</strong> Sistema de e-commerce generando ventas automáticas continuamente</p>
+            <p>✓ <strong>Autoridad de Marca:</strong> Posicionamiento como líder en tu nicho</p>
+            <p>✓ <strong>ROI Positivo:</strong> Retorno de inversión medible y escalable</p>
+        </div>
+</div>
+</div>
+        </section> <!-- end s-about -->   
+
+
+
+        <!-- # works
+        ================================================== -->
+        <section id="works" class="s-works target-section">
+
+            <div class="row">
+                <div class="column xl-12">
+                    <div class="section-header" data-num="02">
+                        <h2 class="text-display-title text02" data-i18n="selected_works">Selected Works.</h2>
+                    </div> <!-- end section-header -->
+                </div>
+            </div>
+
+            <div class="row folio-entries">
+
+                <div class="column entry">
+                    <a href="images/folio/1.jpg" class="entry__link glightbox" data-glightbox="description: .entry__desc-01">
+                        <div class="entry__thumb">
+                            <img src="images/folio/WhatsApp Image 2026-02-01 at 9.23.55 PM (2).jpeg"  alt="Proyects">
+                        </div>
+                        <div class="entry__info">
+                            <h4 class="entry__title" data-i18n="title1"></h4>
+                        
+                        </div>
+                    </a>
+
+                    <div class="glightbox-desc entry__desc-01" >
+                        <p data-i18n="description1">
+                       
+                      
+                        </p>
+                    </div>
+                </div> <!-- entry -->
+
+                <div class="column entry">
+                    <a href="images/folio/2.jpg" class="entry__link glightbox" data-glightbox="description: .entry__desc-02">
+                        <div class="entry__thumb">
+                            <img src="images/folio/WhatsApp Image 2026-02-01 at 9.23.55 PM (1).jpeg"  alt="Proyects">
+                        </div>
+                        <div class="entry__info">
+                            <h4 class="entry__title" data-i18n="title2"> </h4>
+                            
+                        </div>
+                    </a>
+
+                    <div class="glightbox-desc entry__desc-02">
+                        <p data-i18n="description2">
+                        
+                     
+                        </p>
+                    </div>
+                </div> <!-- entry -->
+
+                <div class="column entry">
+                    <a href="images/folio/3.jpg" class="entry__link glightbox" data-glightbox="description: .entry__desc-03">
+                        <div class="entry__thumb">
+                            <img src="images/folio/WhatsApp Image 2026-02-01 at 9.23.55 PM (3).jpeg" alt="Proyects">
+                        </div>
+                        <div class="entry__info">
+                            <h4 class="entry__title" data-i18n="title3"> </h4>
+                            
+                        </div>
+                    </a>
+
+                    <div class="glightbox-desc entry__desc-03">
+                        <p data-i18n="description3">
+                     
+                       
+                        </p>
+                    </div>
+                </div> <!-- entry -->
+
+                <div class="column entry">
+                    <a href="images/folio/4.jpg" class="entry__link glightbox" data-glightbox="description: .entry__desc-04">
+                        <div class="entry__thumb">
+                            <img src="images/folio/WhatsApp Image 2026-02-01 at 9.23.56 PM (1).jpeg"  alt="Proyects">
+                        </div>
+                        <div class="entry__info">
+                            <h4 class="entry__title" data-i18n="title4"> </h4>
+                            
+                        </div>
+                    </a>
+
+                    <div class="glightbox-desc entry__desc-04">
+                        <p data-i18n="description4">
+                        
+                      
+                        </p>
+                    </div>
+                </div> <!-- entry -->
+
+
+
+            </div> <!-- folio entries -->
+
+
+            <div class="row s-testimonials">
+                <div class="column xl-12">
+
+                    <h3 class="s-testimonials__header text-display-title text02" data-i18n="hear_testimonials"> </h3>
+
+                          <div class="pricing-table">
+            <div class="pricing-card">
+                <div class="pricing-name">STARTER</div>
+                <div class="pricing-price">Personalizado</div>
+                <div class="pricing-period">Según tus necesidades</div>
+                <ul class="pricing-features">
+                    <li>Estrategia MASIVO Básica</li>
+                    <li>Múltiples Plataformas</li>
+                    <li>Página Web Profesional</li>
+                    <li>Publicaciones Consistentes</li>
+                    <li>Calendario de Contenido</li>
+                    <li>Branding Visual</li>
+                    <li>Reportes Periódicos</li>
+                    <li>Soporte Continuo</li>
+                </ul>
+                <button class="cta-button">Consultar</button>
+            </div>
+
+            <div class="pricing-card featured">
+                <div class="pricing-badge">Más Completo</div>
+                <div class="pricing-name">PROFESSIONAL</div>
+                <div class="pricing-price">Personalizado</div>
+                <div class="pricing-period">Según tus necesidades</div>
+                <ul class="pricing-features">
+                    <li>Estrategia MASIVO + UP</li>
+                    <li>Todas las Plataformas</li>
+                    <li>Web + Tienda Online</li>
+                    <li>Publicaciones Diarias</li>
+                    <li>Video Profesional</li>
+                    <li>Gestión de Inventario</li>
+                    <li>Campañas Publicitarias</li>
+                    <li>Consultoría Estratégica</li>
+                    <li>Soporte Prioritario</li>
+                </ul>
+                <button class="cta-button">Consultar</button>
+            </div>
+
+            <div class="pricing-card">
+                <div class="pricing-name">ENTERPRISE</div>
+                <div class="pricing-price">Personalizado</div>
+                <div class="pricing-period">Según tus necesidades</div>
+                <ul class="pricing-features">
+                    <li>Las Tres Estrategias Integradas</li>
+                    <li>Omnipresencia Total</li>
+                    <li>E-commerce Avanzado</li>
+                    <li>Producción Ilimitada</li>
+                    <li>Contenido Cinematográfico</li>
+                    <li>Automatizaciones Premium</li>
+                    <li>Equipo Dedicado</li>
+                    <li>Consultoría Continua</li>
+                    <li>Soporte Premium</li>
+                </ul>
+                <button class="cta-button">Consultar</button>
+            </div>
+        </div>
+        
+ <!-- end swiper-container -->
+
+
+                </div> <!-- end column -->
+
+            </div> <!-- end s-testimonials -->
+
+        </section> <!-- end s-works --> 
+
+
+        <!-- # numbers
+        ================================================== -->
+        <section id="numbers" class="s-numbers">
+
+            <div class="row counter-items">
+
+        <!-- GARANTÍA -->
+
+        <!-- FAQ -->
+        <h2 class="text-display-title">Preguntas Frecuentes</h2> 
+        <div>
+        <h4>¿Qué sucede si no tengo presencia en redes sociales actualmente?</h4>
+        <p>¡Perfecto! Comenzaremos desde cero con una estrategia sólida. De hecho, es más fácil construir correctamente desde el inicio que corregir malas prácticas existentes.</p>
+
+        <h4>¿Cuánto tiempo debo dedicar yo personalmente?</h4>
+        <p>Nos encargamos de todo el trabajo pesado. Solo necesitarás dedicar tiempo limitado para reuniones de seguimiento y aprobación de contenido.</p>
+
+        <h4>¿Funciona para cualquier tipo de negocio?</h4>
+        <p>Hemos trabajado exitosamente con restaurantes, consultorías, e-commerce, servicios profesionales, academias y más. La estrategia se adapta a tu industria específica.</p>
+
+        <h4>¿Qué pasa después de completar el programa?</h4>
+        <p>Tendrás un sistema completamente funcional y podrás continuar gestionándolo tú mismo con lo aprendido, o contratar nuestros servicios de mantenimiento.</p>
+
+        <h4>¿Incluye la publicidad pagada en redes sociales?</h4>
+        <p>El presupuesto publicitario se define según tus necesidades. Nosotros diseñamos y gestionamos las campañas para maximizar tu inversión.</p>
+            </div>
+        </div> <!-- end counter-items__item -->
+
+            </div>  <!-- end counter-items -->
+
+        </section> <!-- end s-numbers -->
+
+
+        <!-- # footer 
+        ================================================== -->
+        <footer id="footer" class="s-footer target-section">
+
+            <div class="row">
+                <div class="column lg-12">
+                    <div class="section-header light-on-dark" data-num="03">
+                        <h2 class="text-display-title" data-i18n="footer_title">Get In Touch.</h2>
+                    </div> <!-- end section-header -->
+                </div>
+            </div>
+
+            <div class="row s-footer__content">
+
+                <div class="column xl-6 md-12 s-footer__block s-footer__about">                    
+                    <p class="attention-getter" data-i18n="pfooter">
+                   
+                    </p>               
+                </div> <!-- end section-footer__about -->
+
+                <div class="column xl-6 md-12 s-footer__block s-footer__site-links">
+                    <div class="row">
+                        <div class="column xl-4 lg-5 md-6 tab-12">
+                            <h5 data-i18n="follow_me">Follow Me</h5>
+                            <ul class="link-list">
+                                <li><a href="https://www.instagram.com/web__mark?igsh=MWtuNXN3eDdjbnR3bg==" target="_blank">Instagram</a></li>
+                                <li><a href="https://wa.link/3eucnb" target="_blank">WhatsApp</a></li>
+                               
+                                
+                                
+                            </ul>
+                        </div>
+                        <div class="column xl-6 md-6 tab-12">
+                            <h5 data-i18n="contact_me">Contact Me</h5>
+                            <ul class="link-list">
+                                <li><a href="mailto:#0">webmarkstudio@gmail.com</a></li>
+                                <li><a href="tel:+584121022145">+58 424-7676666</a></li>
+                            </ul> 
+                        </div>
+                    </div>                    
+                </div> <!-- end section-footer__site-links -->
+
+            </div> <!-- end section-footer__content -->
+
+
+            <div class="row s-footer__buttons">
+               
+                <div class="column xl-6 tab-12">
+                    <a href="https://wa.link/3eucnb" target="_blank" class="btn btn--primary btn--large u-fullwidth" data-i18n="message_me">Message Me</a>
+                </div>
+          
+                <div class="column xl-6 tab-12">                    
+                    <a href="images/cvjosea.pdf" target="_blank" class="btn btn--stroke btn--large u-fullwidth" data-i18n="get_my_cv">Get My CV</a>
+                </div>
+            
+            </div> <!-- end section-footer__buttons -->              
+            
+            <div class="row s-footer__bottom">
+                
+                <div class="column xl-6 lg-12">
+                    <ul class="s-footer__social social-list">
+                       
+                        <li>
+                            <a href="https://wa.link/3eucnb" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                    <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                        <span class="u-screen-reader-text" data-i18n="social_whatsapp">WhatsApp</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.instagram.com/web__mark?igsh=MWtuNXN3eDdjbnR3bg==" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                                <i class="fab fa-instagram" aria-hidden="true"></i>
+                                <span class="u-screen-reader-text" data-i18n="social_instagram">Instagram</span>
+                            </a>
+                        </li>
+                       
+                    </ul> 
+                </div> <!-- end section-footer__social -->
+
+                <div class="column xl-6 lg-12">
+                    <p class="ss-copyright">
+                        <span data-i18n="copyright"></span> 
+                        
+                    </p>
+                </div>
+
+            </div> <!-- end section-footer__bottom -->          
+
+            <div class="ss-go-top">
+                <a class="smoothscroll" title="Back to Top" href="#top">                 
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M5.536 21.886a1.004 1.004 0 0 0 1.033-.064l13-9a1 1 0 0 0 0-1.644l-13-9A1 1 0 0 0 5 3v18a1 1 0 0 0 .536.886z"></path></svg>
+                </a>                                
+                <span data-i18n="back_to_top">Back To Top</span>   
+            </div> <!-- end ss-go-top -->
+            
+        </footer> <!-- end s-footer -->
+
+    </div> <!-- end page-wrap -->
+
+
+    <!-- Java Script
+    ================================================== -->
+    <script src="js/i18n.js"></script>
+    <script src="js/plugins.js"></script>
+    <script src="js/main.js"></script>
+
+</body>
+</html>
